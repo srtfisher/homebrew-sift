@@ -1,6 +1,6 @@
 cask "sift" do
-  version "0.1.2"
-  sha256 "ccdbeb8fd5ee988a5fe3a4f88b5b00bef3e0cd1ef46dd80d29c3b7205aa5b97c"
+  version "0.1.3"
+  sha256 "9a3cedba861524f766f2d0bd13a2e8070dbcf83e230f8f4539724e9d320a0329"
 
   url "https://github.com/srtfisher/sift/releases/download/v#{version}/Sift.dmg"
   name "Sift"
@@ -12,6 +12,7 @@ cask "sift" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
