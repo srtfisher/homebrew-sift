@@ -1,6 +1,6 @@
 cask "sift" do
-  version "0.1.6"
-  sha256 "f96bee929714325b454dcdd06fb6d3b6fffa721d88ef0f3ed323ca2e79d649e6"
+  version "0.1.7"
+  sha256 "ea0c99d4d93a03256a046c6206bbb040755fa0e9ed95d06f880339406bb7b5ea"
 
   url "https://github.com/srtfisher/sift/releases/download/v#{version}/Sift.dmg"
   name "Sift"
